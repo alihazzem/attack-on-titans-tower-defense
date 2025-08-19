@@ -86,13 +86,7 @@ public class VolleySpreadCannon extends Weapon
 		
 		VolleySpreadCannon weapon = new VolleySpreadCannon(100 , 5, 10);
 		
-		System.out.println(weapon.turnAttack(laneTitans));
-		int i = 0;
-		 while (!laneTitans.isEmpty()) { 
-	            System.out.println("Data" + i + " : " + laneTitans.peek().getDistance());
-	            laneTitans.poll();
-	            i++;
-	        }
+		weapon.turnAttack(laneTitans);
 	}
 	
 }

@@ -81,13 +81,7 @@ public int turnAttack(PriorityQueue<Titan> laneTitans) {
 		
 		PiercingCannon weapon = new PiercingCannon(30);
 		
-		System.out.println(weapon.turnAttack(laneTitans));
-		int i = 0;
-		 while (!laneTitans.isEmpty()) { 
-	            System.out.println("Data" + i + " : " + laneTitans.peek().getDistance());
-	            laneTitans.poll();
-	            i++;
-	        }
+		weapon.turnAttack(laneTitans);
 	}
 	
 	
