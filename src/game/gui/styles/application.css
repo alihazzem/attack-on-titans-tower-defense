@@ -1,0 +1,544 @@
+/* Dark Theme Attack on Titans GUI - Easy on the Eyes */
+
+/* Root and Base Styles */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-base: #2b2b2b;
+    -fx-background: #1e1e1e;
+    -fx-control-inner-background: #3c3c3c;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Start Screen Styles */
+.start-screen {
+    -fx-background-color: linear-gradient(to bottom, #1a1a1a, #2d2d2d);
+    -fx-text-fill: #e0e0e0;
+}
+
+.title {
+    -fx-text-fill: #ff6b6b;
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 107, 107, 0.4), 8, 0, 0, 2);
+}
+
+.subtitle {
+    -fx-text-fill: #b0b0b0;
+    -fx-font-size: 20px;
+}
+
+.mode-button {
+    -fx-background-color: linear-gradient(to bottom, #4a90e2, #357abd);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 20 40 20 40;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.5), 8, 0, 0, 3);
+    -fx-min-width: 200px;
+    -fx-border-color: #5a9df2;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+.mode-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #5a9df2, #4a90e2);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(three-pass-box, rgba(74, 144, 226, 0.4), 10, 0, 0, 4);
+}
+
+.mode-info {
+    -fx-background-color: rgba(60, 60, 60, 0.8);
+    -fx-background-radius: 10;
+    -fx-border-color: #555555;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 6, 0, 0, 3);
+}
+
+.mode-description {
+    -fx-fill: #c0c0c0;
+    -fx-font-size: 14px;
+}
+
+.instructions-button {
+    -fx-background-color: linear-gradient(to bottom, #6c5ce7, #5a4fcf);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 15 30 15 30;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 6, 0, 0, 2);
+    -fx-border-color: #7c6cf7;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+}
+
+.instructions-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #7c6cf7, #6c5ce7);
+}
+
+/* Game View Styles */
+.game-view {
+    -fx-background-color: linear-gradient(to bottom, #1e1e1e, #2a2a2a);
+}
+
+.top-panel {
+    -fx-background-color: #2d2d2d;
+    -fx-border-color: #444444;
+    -fx-border-width: 0 0 2 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 6, 0, 0, 3);
+    -fx-padding: 15;
+}
+
+.game-info-panel {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 8;
+    -fx-border-color: #555555;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 4, 0, 0, 2);
+}
+
+.game-info {
+    -fx-text-fill: #e0e0e0;
+    -fx-background-color: #404040;
+    -fx-background-radius: 6;
+    -fx-padding: 10 15 10 15;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-border-color: #555555;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+}
+
+.selected-lane-info {
+    -fx-text-fill: #4a90e2;
+    -fx-background-color: rgba(74, 144, 226, 0.15);
+    -fx-background-radius: 6;
+    -fx-padding: 8 12 8 12;
+    -fx-font-weight: bold;
+    -fx-border-color: #4a90e2;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+}
+
+.control-button {
+    -fx-background-color: linear-gradient(to bottom, #fd9644, #e8843c);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 25 12 25;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 4, 0, 0, 2);
+    -fx-border-color: #fda654;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+}
+
+.control-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #fda654, #fd9644);
+}
+
+.control-button:disabled {
+    -fx-background-color: #666666;
+    -fx-cursor: default;
+    -fx-effect: none;
+    -fx-border-color: #555555;
+}
+
+.section-title {
+    -fx-text-fill: #e0e0e0;
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 6;
+    -fx-padding: 10 15 10 15;
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+    -fx-border-color: #555555;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 3, 0, 0, 2);
+}
+
+/* Lane View Styles */
+.lane-view {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 12;
+    -fx-border-color: #555555;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 8, 0, 0, 4);
+    -fx-padding: 15;
+    -fx-spacing: 10;
+}
+
+.selected-lane {
+    -fx-border-color: #4a90e2;
+    -fx-border-width: 3;
+    -fx-effect: dropshadow(three-pass-box, rgba(74, 144, 226, 0.4), 10, 0, 0, 0);
+}
+
+.lost-lane {
+    -fx-background-color: rgba(255, 107, 107, 0.1);
+    -fx-border-color: #ff6b6b;
+    -fx-opacity: 0.7;
+}
+
+.lanes-container {
+    -fx-background-color: #2a2a2a;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+    -fx-spacing: 15;
+}
+
+/* Lanes Scroll Pane */
+.lanes-scroll {
+    -fx-background-color: transparent;
+    -fx-border-color: #404040;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+}
+
+.lanes-scroll .viewport {
+    -fx-background-color: transparent;
+}
+
+.lanes-scroll .scroll-bar:vertical {
+    -fx-background-color: #404040;
+    -fx-pref-width: 12;
+}
+
+.lanes-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: #606060;
+    -fx-background-radius: 6;
+}
+
+.lanes-scroll .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #707070;
+}
+
+.lanes-scroll .scroll-bar:vertical .increment-button,
+.lanes-scroll .scroll-bar:vertical .decrement-button {
+    -fx-background-color: #404040;
+    -fx-pref-height: 12;
+}
+
+.lanes-scroll .scroll-bar:vertical .increment-arrow,
+.lanes-scroll .scroll-bar:vertical .decrement-arrow {
+    -fx-background-color: #c0c0c0;
+}
+
+.lane-grid {
+    -fx-background-color: #333333;
+    -fx-background-radius: 6;
+    -fx-border-color: #555555;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-padding: 5;
+}
+
+.wall-health {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: #e0e0e0;
+}
+
+.danger-level {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: #e0e0e0;
+}
+
+.select-lane-button {
+    -fx-background-color: linear-gradient(to bottom, #4a90e2, #357abd);
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16 8 16;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 3, 0, 0, 1);
+    -fx-border-color: #5a9df2;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+}
+
+.select-lane-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #5a9df2, #4a90e2);
+}
+
+.select-lane-button:disabled {
+    -fx-background-color: #666666;
+    -fx-cursor: default;
+    -fx-effect: none;
+    -fx-border-color: #555555;
+}
+
+.weapons-panel {
+    -fx-background-color: #404040;
+    -fx-background-radius: 8;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 10;
+    -fx-border-color: #555555;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.weapon-item {
+    -fx-text-fill: #00d2aa;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-background-color: rgba(0, 210, 170, 0.15);
+    -fx-background-radius: 4;
+    -fx-padding: 4 8 4 8;
+    -fx-border-color: #00d2aa;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+.no-weapons {
+    -fx-text-fill: #888888;
+    -fx-font-style: italic;
+    -fx-font-size: 12px;
+}
+
+/* Weapon Shop Styles */
+.weapon-shop-panel {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 12;
+    -fx-border-color: #555555;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 8, 0, 0, 4);
+    -fx-padding: 15;
+}
+
+.weapon-shop {
+    -fx-text-fill: #e0e0e0;
+}
+
+.shop-instruction {
+    -fx-text-fill: #4a90e2;
+    -fx-background-color: rgba(74, 144, 226, 0.15);
+    -fx-background-radius: 6;
+    -fx-padding: 10;
+    -fx-font-weight: bold;
+    -fx-border-color: #4a90e2;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+}
+
+.weapons-container {
+    -fx-background-color: transparent;
+    -fx-spacing: 10;
+}
+
+.weapons-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.weapon-item-shop {
+    -fx-background-color: #404040;
+    -fx-background-radius: 10;
+    -fx-border-color: #666666;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 6, 0, 0, 3);
+    -fx-padding: 15;
+}
+
+.weapon-item-shop:hover {
+    -fx-border-color: #4a90e2;
+    -fx-effect: dropshadow(three-pass-box, rgba(74, 144, 226, 0.3), 8, 0, 0, 4);
+}
+
+.weapon-name {
+    -fx-text-fill: #4a90e2;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+}
+
+.weapon-type {
+    -fx-text-fill: #c0c0c0;
+    -fx-font-size: 13px;
+}
+
+.weapon-price {
+    -fx-text-fill: #fd9644;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.weapon-damage {
+    -fx-text-fill: #ff6b6b;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.weapon-range {
+    -fx-text-fill: #6c5ce7;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.weapon-description {
+    -fx-text-fill: #b0b0b0;
+    -fx-font-size: 12px;
+}
+
+.purchase-button {
+    -fx-background-color: linear-gradient(to bottom, #00d2aa, #00b894);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 10 20 10 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 4, 0, 0, 2);
+    -fx-border-color: #00e2ba;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+}
+
+.purchase-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #00e2ba, #00d2aa);
+}
+
+.purchase-button:disabled {
+    -fx-background-color: #666666;
+    -fx-cursor: default;
+    -fx-effect: none;
+    -fx-border-color: #555555;
+}
+
+/* Game Over Screen Styles */
+.game-over-screen {
+    -fx-background-color: linear-gradient(to bottom, #1a1a1a, #2d2d2d);
+    -fx-text-fill: #e0e0e0;
+}
+
+.game-over-title {
+    -fx-text-fill: #ff6b6b;
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 107, 107, 0.5), 12, 0, 0, 4);
+}
+
+.defeat-message {
+    -fx-text-fill: #ff9f9f;
+    -fx-font-size: 18px;
+}
+
+.final-score {
+    -fx-text-fill: #e0e0e0;
+    -fx-background-color: rgba(60, 60, 60, 0.8);
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 10, 0, 0, 4);
+    -fx-border-color: #555555;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+}
+
+.performance-message {
+    -fx-text-fill: #00d2aa;
+    -fx-font-style: italic;
+    -fx-font-size: 16px;
+}
+
+.return-button {
+    -fx-background-color: linear-gradient(to bottom, #00d2aa, #00b894);
+    -fx-text-fill: white;
+    -fx-padding: 18 35 18 35;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 8, 0, 0, 3);
+    -fx-border-color: #00e2ba;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+.return-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #00e2ba, #00d2aa);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* Instructions Dialog Styles */
+.instructions-dialog {
+    -fx-background-color: #3c3c3c;
+    -fx-background-radius: 12;
+    -fx-border-color: #555555;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 12, 0, 0, 6);
+}
+
+.instructions-title {
+    -fx-text-fill: #4a90e2;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.instructions-content {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 14px;
+    -fx-line-spacing: 2;
+}
+
+.instructions-section {
+    -fx-text-fill: #c0c0c0;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.instructions-text {
+    -fx-fill: #b0b0b0;
+    -fx-font-size: 13px;
+}
+
+/* Scrollbar Styles */
+.scroll-bar {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: #444444;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #666666;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #777777;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #333333;
+}
+
+/* Alert Dialog Styles */
+.alert {
+    -fx-background-color: #3c3c3c;
+}
+
+.alert .header-panel {
+    -fx-background-color: #404040;
+}
+
+.alert .content {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 14px;
+}
+
+/* Separator Styles */
+.separator .line {
+    -fx-border-color: #555555;
+    -fx-border-width: 1 0 0 0;
+}
